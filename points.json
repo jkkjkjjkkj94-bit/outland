@@ -34,9 +34,10 @@
     "name": "Supermercado Paulistano",
     "city": "Salto de Pirapora",
     "item": "Alimentos",
-    "lat": null,
-    "lng": null,
+    "lat": -23.6297223,
+    "lng": -47.576667,
     "authorized": false,
-    "status": "pending_review"
+    "status": "pending_site_safety_review",
+    "permission_reported": true
   }
 ]
