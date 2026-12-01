@@ -28,5 +28,15 @@
     "lng": null,
     "authorized": false,
     "status": "pending_review"
+  },
+  {
+    "id": "sp-paulistano",
+    "name": "Supermercado Paulistano",
+    "city": "Salto de Pirapora",
+    "item": "Alimentos",
+    "lat": null,
+    "lng": null,
+    "authorized": false,
+    "status": "pending_review"
   }
 ]
