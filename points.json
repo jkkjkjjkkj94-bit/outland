@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "sp-1",
+    "name": "Praça Elpídio Marcello",
+    "city": "Salto de Pirapora",
+    "item": "Água",
+    "lat": null,
+    "lng": null,
+    "authorized": false,
+    "status": "pending_review"
+  },
+  {
+    "id": "sp-2",
+    "name": "Praça Rodrigo Fernandes",
+    "city": "Salto de Pirapora",
+    "item": "Bateria",
+    "lat": null,
+    "lng": null,
+    "authorized": false,
+    "status": "pending_review"
+  },
+  {
+    "id": "sp-3",
+    "name": "Praça Antônio Mendes",
+    "city": "Salto de Pirapora",
+    "item": "Alimentos",
+    "lat": null,
+    "lng": null,
+    "authorized": false,
+    "status": "pending_review"
+  }
+]
